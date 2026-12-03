@@ -126,7 +126,7 @@ Gamble With Your Friends도 이후 평균 동접이 약 1.1만~1.4만 명으로 
 
 ### 플랫폼 노출 구조
 
-밸브 문서에 따르면 위시리스트는 Popular Upcoming 등 몇몇 예외를 빼면 알고리즘 노출 요소가 아니고, 'More Like This' 추천은 게임의 상위 20개 태그로 유사 게임을 고른다(공식, 가이드 인용, [Trapster](https://www.trapster.gg/blog/how-steam-algorithm-works); [Steampageanalyzer](https://www.steampageanalyzer.com/blog/steam-algorithm-explained)). 태그 남용은 이 추천을 약하게 만든다.
+스팀의 'More Like This' 추천은 게임의 상위 20개 태그로 유사 게임을 고르고, 태그 남용은 이 추천을 약하게 만든다(공식, 가이드 인용, [Steampageanalyzer](https://www.steampageanalyzer.com/blog/steam-algorithm-explained)). 반면 밸브 문서는 Popular Upcoming 등 몇몇 예외를 빼면 위시리스트가 알고리즘 노출 요소가 아니라고 밝힌다(공식, 가이드 인용, [Trapster](https://www.trapster.gg/blog/how-steam-algorithm-works)).
 
 차트 자체가 진열대다. Schedule I은 출시 24시간 만에 최고 판매 1위에 올랐고([PCGamesN](https://www.pcgamesn.com/schedule-1/steam-top-seller)), R.E.P.O.는 최다 플레이 7위에 올랐다([80 Level](https://80.lv/articles/this-indie-co-op-horror-goes-viral-seeing-over-230k-concurrent-players)). Probably Stolen은 출시 직후 스팀 전 세계 최고 매출 2위였다([WN Hub](https://wnhub.io/news/finance/item-52533)).
 
@@ -165,6 +165,7 @@ Palworld(팰월드) 개발사 Pocketpair는 Windrose의 퍼블리셔 또는 일�
 | MIMESIS(미메시스) | ReLU Games / 크래프톤 | 해외 인플루언서의 자발적 플레이 영상, 유튜브 게임 카테고리 시청자 1위(회사 주장) | 50일 100만 장, 2026.11 240만 장 이상(공식) | [ZDNet Korea](https://zdnet.co.kr/view/?no=20251218100733); [인벤](https://www.inven.co.kr/webzine/news/?news=323560) |
 | Shape of Dreams(셰이프 오브 드림즈) | Lizard Smoothie(4인) / 네오위즈 | 출시 전 넥스트 페스트 트렌딩 10위권, 최대 4인 협동 로그라이크 | 7일 30만, 2주 50만, 2025.12.31 100만 장(공식) | [인벤](https://www.inven.co.kr/webzine/news/?news=309623); [ZDNet Korea](https://zdnet.co.kr/view/?no=20250930094533); [네오위즈](https://www.neowiz.com/kr/media/press-release-detail/3378) |
 | Void Diver(보이드 다이버) | 네모스튜디오 / 로드컴플릿 | 2026.1.26 데모 후 풍월량·침착맨 입소문 | 2주 위시 5만, 2026.5.19 12만 개 이상 | [다음 뉴스](https://v.daum.net/v/20260519095050440); [디스이즈게임](https://www.thisisgame.com/articles/430259) |
+
 한국 크리에이터 방송이 인디 판매를 얼마나 올렸는지 보여주는 정량 자료는 없다(미확인). 가장 구체적인 사례인 Void Diver는 데모 공개 뒤 "풍월량, 침착맨 등 유명 스트리머들에게도 입소문"을 탔다([다음 뉴스](https://v.daum.net/v/20260519095050440)). TGS 2026에서는 SNS나 국내 인방으로 이 게임을 알았다는 방문객이 많았다([디스이즈게임](https://www.thisisgame.com/articles/430259)).
 
 이 효과는 같은 시기 넥스트 페스트 효과와 분리할 수 없다. 컴투스 콘텐츠는 방송이 히트에 큰 영향을 주지만, 짧은 인디 호러는 시청이 구매로 잘 이어지지 않는다고 지적한다([Com2uS ON](https://on.com2us.com/content/%EB%B2%84%ED%8A%9C%EB%B2%84/)).

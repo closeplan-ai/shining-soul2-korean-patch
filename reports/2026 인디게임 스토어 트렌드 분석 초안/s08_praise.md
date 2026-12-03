@@ -31,7 +31,9 @@ GameDiscoverCo 설문(약 2,000명)은 $10, 나아가 $5 미만이면 친구 그
 
 How to Fish는 값싸고 혼란스러운 협동 낚시로 퍼졌고, TechTimes는 "Landfall 모델이 또 AAA 예산을 이겼다"고 평했다([TechTimes](https://www.techtimes.com/articles/325314/20260824/how-fish-crosses-268k-steam-players-landfall-model-beats-aaa-budgets-again.htm)). 이런 게임은 'friendslop'이라는 장르명까지 얻었다([Wikipedia](https://en.wikipedia.org/wiki/Friendslop)).
 
-판단: 칭찬의 대상은 완성도보다 친구와 함께 만드는 우스운 사건이다. 그 대가로 솔로 플레이와 치터 불만이 뒤따른다(9장).
+다만 협동 히트작은 업데이트 요구도 부른다. PEAK 개발사는 "업데이트는 권리가 아니라 보너스"이며 자신들은 라이브 서비스 스튜디오가 아니라고 맞섰다([PC Gamer](https://pcgamer.com/games/adventure/any-update-is-a-bonus-not-a-right-peak-devs-snap-back-at-ungrateful-players-demanding-more-updates-neither-us-or-aggro-crab-are-live-service-studios)).
+
+판단: 칭찬의 대상은 완성도보다 친구와 함께 만드는 우스운 사건이다. 그 대가로 솔로 플레이·치터 불만과 업데이트 압박이 뒤따른다(9장).
 
 **'한 판만 더'.** Megabonk에는 "컴퓨터에서 손을 뗄 수가 없다", "완벽한 brain rot" 같은 반응이 헤드라인에 올랐다([GamesRadar](https://www.gamesradar.com/games/roguelike/i-cant-pry-myself-from-the-computer-new-roguelike-hailed-as-a-mix-of-vampire-survivors-and-risk-of-rain-2-and-im-starting-to-see-why-it-has-4-000-very-positive-steam-reviews-after-just-one-week); [GamesRadar](https://www.gamesradar.com/games/roguelike/baldurs-gate-3-publishing-director-joins-palworld-dev-fps-legend-shroud-and-thousands-of-positive-players-on-steam-on-the-megabonk-hype-train-its-the-perfect-brain-rot)). Engadget은 BALL x PIT의 "깊이 만족스러운 그라인드"가 자꾸 돌아오게 한다고 썼다([Engadget](https://www.engadget.com/gaming/ball-x-pits-deeply-satisfying-grind-keeps-me-coming-back-for-more-171000754.html)). Vampire Crawlers는 중독성과 계속 나오는 새 메커니즘으로 출시 직후 긍정 98%를 받았다([ixbt](https://ixbt.games/en/news/2026/04/23/410972-vampire-crawlers-poluchila-98-polozhitelnykh-otzyvov-v-steam-i-stala-khitom.html); [GamesRadar](https://www.gamesradar.com/games/roguelike/hope-you-saved-room-after-slay-the-spire-2-because-the-vampire-survivors-deckbuilder-is-already-overwhelmingly-positive-on-steam-after-4-000-reviews/)).
 
@@ -51,11 +53,13 @@ PEAK는 일부 이용자를 "플레이 불가"로 만든 패치 뒤 공개 베�
 
 Subnautica 2(서브노티카 2)의 한 리뷰어는 "문제는 Krafton이지, 수년을 바친 개발자가 아니다"라고 선을 그었다([Steam 리뷰](https://steamcommunity.com/app/1962700/reviews/?browsefilter=toprated)). 판단: 플레이어는 문제 자체보다 방치에 점수를 깎는다. 2026년 히트작 5종의 최근 평가가 전체 평가보다 4–7%p 높은 것도 출시 후 수정과 맞물린 것으로 보인다(9장 표).
 
+**익숙한 재미의 새 조합.** Megabonk는 'Vampire Survivors와 Risk of Rain 2의 혼합'이라는 평을 받았다([GamesRadar 헤드라인](https://www.gamesradar.com/games/roguelike/i-cant-pry-myself-from-the-computer-new-roguelike-hailed-as-a-mix-of-vampire-survivors-and-risk-of-rain-2-and-im-starting-to-see-why-it-has-4-000-very-positive-steam-reviews-after-just-one-week)). Escape from Duckov는 'Escape from Tarkov의 PvE 변주'로, Windrose는 'Black Flag의 갈증을 제대로 채운다'는 평으로 소개됐다([GamesRadar](https://www.gamesradar.com/games/third-person-shooter/a-new-shooter-is-gaining-on-battlefield-6-and-arc-raiders-on-steams-top-sellers-and-its-only-usd18-escape-from-duckov-is-a-pve-riff-on-escape-from-tarkov-with-180-000-peak-players); [GamesRadar](https://www.gamesradar.com/games/open-world/open-world-pirate-survival-game-windrose-launches-to-69-000-steam-players-and-88-percent-positive-reviews-scratches-that-black-flag-itch-in-the-best-way/)). 판단: 플레이어는 검증된 재미를 한 줄로 설명되는 새 조합이나 낮은 문턱으로 다시 줄 때 칭찬한다.
+
 **그 밖의 호평.** Blue Prince는 평론가들에게 퍼즐 설계를 극찬받았다([Ayregon via OpenCritic](https://opencritic.com/ayregon/review/18352/blue-prince); [TrendingNow](https://trendingnow.games/reviews/blue-prince-review)). Steam Awards 2025에서 Hades II는 'Best Game on Steam Deck', Dispatch는 'Outstanding Story-Rich Game'을 받았다(공식, [XDA](https://www.xda-developers.com/valve-has-announced-the-winners-of-the-2025-steam-awards-and-one-game-took-two-trophies-home/); [Insider Gaming](https://insider-gaming.com/2025-steam-awards-all-award-winners/)). 판단: Steam Deck 최적화와 강한 이야기도 플레이어 투표로 보상받는다.
 
 ### 모바일에서 칭찬받는 요소
 
-모바일 호평은 광고에 끌려다니지 않는 구조에 모이며, 그런 게임은 별점 4.6–5.0★에 분포한다. Balatro(발라트로)는 미국 App Store에서 약 10.5만 건 평가로 약 5.0★이다(공식, [App Store US](https://apps.apple.com/us/app/balatro/id6502453075?see-all=reviews&platform=iphone)).
+모바일 호평은 광고에 끌려다니지 않는 구조에 모이며, 이번에 확인된 그런 게임 3종(Balatro, BALL x PIT, Vampire Survivors)은 별점 4.6–5.0★이다. Balatro(발라트로)는 미국 App Store에서 약 10.5만 건 평가로 약 5.0★이다(공식, [App Store US](https://apps.apple.com/us/app/balatro/id6502453075?see-all=reviews&platform=iphone)).
 
 **추가 결제 없는 1회 구매.** Engadget은 Balatro를 "거의 완벽한 모바일 포트"라 부르며 "거슬리는 광고나 추가 구매가 전혀 없다"고 썼다(2024, [Engadget](https://www.engadget.com/gaming/balatro-is-an-almost-perfect-mobile-port-163050971.html)). Balatro는 2025년 미국 iPhone 유료 게임 2위였다([9to5Mac](https://9to5mac.com/2025/12/10/here-are-iphones-most-downloaded-apps-and-games-of-2025/)). 애플 코리아의 2025년 iPhone 유료 게임 목록에도 Balatro와 Stardew Valley(스타듀 밸리)가 올랐다(공식, [App Store KR](https://apps.apple.com/kr/iphone/room/6756371615)).
 
@@ -77,7 +81,9 @@ Capybara Go! 옹호 리뷰는 무료로 하든, 광고를 보든, 결제하든 �
 
 **한국어 지원.** Steam 한국어 리뷰에는 "빠른 한글 지원을 원합니다" 같은 요청이 꾸준히 달린다(날짜 미상, [UNDYING 한국어 리뷰](https://steamcommunity.com/app/638990/reviews/?l=koreana&browsefilter=toprated)). 게임메카는 한글 지원·번역 수정을 다루는 '[스팀 한글로]' 연재를 운영한다([게임메카](https://trees.gamemeca.com/view.php?gid=1760323)). 부산 인디 커넥트의 Valve 세션에서 한 앞서 해보기 협동 게임 개발자는 매출의 86%가 한국에서 나왔다고 밝혔다([Inven Global](https://www.invenglobal.com/articles/27761/developers-fear-ai-slop-and-clones-valve-answers-directly)).
 
-Valve는 현지화를 '닭과 달걀' 문제로 보고, 위시리스트 데이터로 수요부터 확인하라고 조언했다([Inven Global](https://www.invenglobal.com/articles/27761/developers-fear-ai-slop-and-clones-valve-answers-directly)). Valve 관계자가 현지화로 매출이 "최대 140%" 늘 수 있다고 했다는 보도도 있으나, Valve 원문은 확인되지 않았다(미확인, [Latis Global](https://latisglobal.com/en/blog-en/steam-importance-of-localization-and-self-publishing-guide/)).
+Valve는 현지화를 '닭과 달걀' 문제로 보고, 위시리스트 데이터로 수요부터 확인하라고 조언했다([Inven Global](https://www.invenglobal.com/articles/27761/developers-fear-ai-slop-and-clones-valve-answers-directly)). Valve 관계자가 현지화로 매출이 "최대 140%" 늘 수 있다고 했다는 보도도 있으나, Valve 원문은 확인되지 않았다(미확인, [Latis Global](https://latisglobal.com/en/blog-en/steam-importance-of-localization-and-self-publishing-guide/)). 
+
+Steam 설문에서 한국어 이용자 비중은 1.63%(2026-08)다(공식, 플랫폼 범위 불분명, [Steam 설문](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam?l=koreana)). 판단: 비중은 작지만, 한국어 지원이 한국 구매를 가른다는 신호는 일관된다.
 
 **협동 로그라이크.** Shape of Dreams(셰이프 오브 드림즈)는 최대 4인 협동 3D 로그라이크 액션이다. 2025-09-25까지 50만 장을 팔았고, 그중 60%가 아시아였다(공식, [ZDNet Korea](https://zdnet.co.kr/view/?no=20250930094533)). 2025-12-31에는 100만 장을 넘겨 네오위즈의 두 번째 인디 밀리언셀러가 됐다(공식, [네오위즈 보도자료](https://www.neowiz.com/kr/media/press-release-detail/3378)).
 
@@ -85,7 +91,7 @@ Valve는 현지화를 '닭과 달걀' 문제로 보고, 위시리스트 데이�
 
 **스트리머 입소문.** Void Diver(보이드 다이버)는 2026-01-26 데모 공개 후 풍월량, 침착맨 등 유명 스트리머에게 입소문을 탔다([다음 뉴스](https://v.daum.net/v/20260519095050440); [디스이즈게임](https://www.thisisgame.com/articles/430259)). 위시리스트는 2주 만에 5만, 2026-05-19까지 12만 이상이 쌓였다(공식, [다음 뉴스](https://v.daum.net/v/20260519095050440)). 다만 짧은 공포 인디는 방송을 '보기만 하고' 사지 않는 효과 탓에 판매 전환이 어렵다는 지적도 있다([Com2uS ON](https://on.com2us.com/content/%EB%B2%84%ED%8A%9C%EB%B2%84/)).
 
-**착한 과금과 단품 구매.** 한국 구글 플레이의 2026년 인디 상은 강제 광고 없는 Forge Master에 돌아갔다(공식, [Google Korea 블로그](https://blog.google/intl/ko-kr/products/android-play-hardware/googleplay-best-of-2026-kr/)). 애플 코리아의 2025년 iPhone 유료 게임 목록에는 Balatro, Stardew Valley 같은 단품 게임이 올랐다(공식, [App Store KR](https://apps.apple.com/kr/iphone/room/6756371615)).
+**착한 과금과 단품 구매.** 한국 큐레이션도 같은 쪽을 향한다. 2026년 구글 플레이 한국 인디 상은 강제 광고 없는 Forge Master였고, 애플 코리아의 2025년 유료 순위에는 Balatro와 Stardew Valley가 올랐다(공식, [Google Korea 블로그](https://blog.google/intl/ko-kr/products/android-play-hardware/googleplay-best-of-2026-kr/); [App Store KR](https://apps.apple.com/kr/iphone/room/6756371615)).
 
 **현금 환불이라는 신뢰.** 넥슨이 2026-01-28 메이플 키우기의 유료 결제 전액 환불을 발표하자, 업계는 '이례적'이라고 평했다(공식, [네이트](https://news.nate.com/view/20260128n36460); [네이트](https://news.nate.com/view/20260129n37490)). 이후 이용자들은 111퍼센트의 재화 보상을 넥슨의 전액 환불과 비교하며 비판했다([시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=419072)). 판단: 한국 이용자는 사과문보다 현금 환불과 정확한 확률 공개 같은 '집행되는 신뢰'를 반긴다.
 
