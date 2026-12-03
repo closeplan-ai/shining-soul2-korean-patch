@@ -131,11 +131,13 @@ Legend of Mortal(활협전) 퍼블리셔는 한국어 품질을 사과하고 무
 
 판단: 검수 없는 AI 번역은 번역이 없는 것보다 나쁠 수 있다. 언어별 점수가 생기면 한국어 점수가 따로 노출되기 때문이다.
 
-**확률과 환불.** 메이플 키우기는 얻을 수 있다고 안내한 최대 옵션이 실제로는 나올 수 없었다는 점에서 '고지와 실제의 불일치'였다. 한국게임이용자협회는 약 1,500명을 대리해 전자상거래법 위반으로 공정위에 신고했고, 문체부는 게임위와 후속 조치를 검토했다([네이트](https://news.nate.com/view/20260128n37514); [네이트](https://news.nate.com/view/20260128n37997)). 운빨존많겜 건은 게임위가 신설 이용자보호본부 피해조사팀을 통해 조사를 준비했다([경향게임스](https://www.khgames.co.kr/news/articleView.html?idxno=301156); [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=419072)).
+**확률과 환불.** 메이플 키우기는 안내한 최대 어빌리티 옵션이 실제로는 나올 수 없었던 '고지와 실제의 불일치'였다([네이트](https://news.nate.com/view/20260128n36460)). 한국게임이용자협회는 약 1,500명을 대리해 전자상거래법 위반으로 공정위에 신고했고, 문체부는 게임위와 후속 조치를 검토했다([네이트](https://news.nate.com/view/20260128n37514); [네이트](https://news.nate.com/view/20260128n37997)). 운빨존많겜 건은 게임위가 신설 이용자보호본부 피해조사팀을 통해 조사를 준비했다([경향게임스](https://www.khgames.co.kr/news/articleView.html?idxno=301156); [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=419072)).
 
 판단: 한국에서는 확률 오류에 현금 환불이 새 기준선이 됐다. 환불 이용자에게 주는 불이익은 법적 위험이다.
 
-**원화 가격.** 원화 기준 환율 변경 주장은 2026년 3월 말로 시점을 적은 구매 가이드에도 나오지만, Valve 문서로는 확인되지 않았다(미확인, [nyangcorp](https://nyangcorp.com/games/guide/steam-game-cheap-buying-guide)). Valve 지역 가격 도구 개편 기사는 35개 통화, 4개 지역 그룹, 3가지 환산 방식을 다루지만, 원화 언급이 없고 기존 가격을 자동으로 바꾸지도 않는다([games.gg](https://games.gg/news/steam-regional-pricing-overhaul-35-currencies/)). 특정 게임의 원화 가격을 겨냥한 2025–26년 한국 반발 사례는 확인되지 않았다(미확인).
+**원화 가격.** Steam 지역 가격 환산의 원화 기준 환율이 달러당 ₩1,150에서 ₩1,450으로 바뀌었다는 주장은 Valve 문서로 확인되지 않았다(미확인, [에펨코리아](https://www.fmkorea.com/best/9663425624)). 한 구매 가이드는 같은 변경을 2026년 3월 말로 적었다(미확인, [nyangcorp](https://nyangcorp.com/games/guide/steam-game-cheap-buying-guide)).
+
+Valve 지역 가격 도구 개편 기사는 35개 통화, 4개 지역 그룹, 3가지 환산 방식을 다루지만, 원화 언급이 없고 기존 가격을 자동으로 바꾸지도 않는다([games.gg](https://games.gg/news/steam-regional-pricing-overhaul-35-currencies/)). 특정 게임의 원화 가격을 겨냥한 2025–26년 한국 반발 사례는 확인되지 않았다(미확인).
 
 판단: 주장이 사실이라면 권장 원화 가격은 약 26%(1,450÷1,150) 오른다. 원화 가격은 Valve 권장가를 그대로 쓰지 말고 직접 검토하는 편이 안전하다.
 
@@ -145,7 +147,7 @@ Legend of Mortal(활협전) 퍼블리셔는 한국어 품질을 사과하고 무
 
 ### Steam 리뷰·환불의 작동 방식
 
-Steam은 2025-08-18부터 공개 리뷰 2,000건 초과, 해당 언어 리뷰 200건 초과 게임에 그 언어 점수를 기본으로 보여 준다(공식, [GamesRadar](https://www.gamesradar.com/games/valve-makes-major-change-to-steam-user-reviews-with-new-language-specific-scores-enabled-by-default-which-could-explain-or-minimize-review-bombs); [Steam 뉴스](https://store.steampowered.com/oldnews/21695)). 점수가 처음 표시되는 기준은 리뷰 10건이고, 알고리즘 노출에서 점수가 문제 되는 선은 40%다.
+Steam은 2025-08-18부터 공개 리뷰 2,000건 초과, 해당 언어 리뷰 200건 초과 게임에 그 언어 점수를 기본으로 보여 준다(공식, [GamesRadar](https://www.gamesradar.com/games/valve-makes-major-change-to-steam-user-reviews-with-new-language-specific-scores-enabled-by-default-which-could-explain-or-minimize-review-bombs); [Steam 뉴스](https://store.steampowered.com/oldnews/21695)). 점수가 처음 표시되는 기준은 리뷰 10건이고, 알고리즘 노출에서 점수가 문제 되는 선은 40%다(공식, [GamesRadar](https://www.gamesradar.com/games/valve-makes-major-change-to-steam-user-reviews-with-new-language-specific-scores-enabled-by-default-which-could-explain-or-minimize-review-bombs); [Steamworks](https://partner.steamgames.com/doc/marketing/visibility)).
 
 **언어별 점수.** Valve는 언어별 점수에 확신을 갖기 위해 전체 점수(10건)보다 기준을 높였다고 설명했다(공식, [GamesRadar](https://www.gamesradar.com/games/valve-makes-major-change-to-steam-user-reviews-with-new-language-specific-scores-enabled-by-default-which-could-explain-or-minimize-review-bombs)). 이용자는 설정에서 전체 언어 점수로 되돌릴 수 있고, 스토어에서 언어별 분포를 볼 수 있다([GamingOnLinux](https://www.gamingonlinux.com/2025/08/valve-announce-language-specific-user-review-scores-for-steam-games)).
 
@@ -180,7 +182,7 @@ Facepunch와 RocketWerkz의 환불 사유 1·2위는 "재미없음"과 "실수�
 
 반대 사례도 있다. 한 게임의 간체 중국어 부정 리뷰 100건에서 0–2시간 작성 비중은 14%로, 2–4시간·4–6시간 구간과 비슷했다([Medium](https://medium.com/@slinceblue/overwhelmed-by-negativity-c0bc1079b5f2)). 판단: 첫 2시간은 환불 창과 부정 리뷰가 겹치는 구간으로 보이지만, 둘의 인과는 입증되지 않았다.
 
-**출시 직후 리뷰가 가장 가혹하다.** 2026년 비협동 히트작 5종은 모두 최근 평가가 전체 평가보다 4–7%p 높았다(공식, Steam 스토어 스냅샷, 시점 미상, 영어 점수일 가능성).
+**출시 직후 리뷰가 가장 가혹하다.** 친구 협동 파티형이 아닌 2026년 히트작 5종은 모두 최근 평가가 전체 평가보다 4–7%p 높았다(공식, Steam 스토어 스냅샷, 시점 미상, 영어 점수일 가능성).
 
 | 게임 | 최근 평가(%) | 전체 평가(%) | 차이(%p) | 출처 |
 |---|---|---|---|---|
@@ -205,3 +207,134 @@ MECCHA CHAMELEON은 동시 접속이 2026-06-21 최고 340,534명에서 11월 �
 
 ### 이 섹션의 출처
 
+- [Kotaku: binding of isaac update review bombed over](https://kotaku.com/binding-of-isaac-update-review-bombed-over-ai-generated-music-in-gta-6-mode-woke-up-to-a-sht-show-obviously-i-had-no-idea-2000759213)
+- [PC Gamer 헤드라인: steam week in review a touch of](https://www.pcgamer.com/gaming-industry/steam-week-in-review-a-touch-of-ai-is-all-it-takes-to-trigger-backlash-as-a-promising-new-indie-falls-afoul-of-slop-skeptics/)
+- [PC Gamer 헤드라인: hollow knight silksong sinks to mixed steam](https://www.pcgamer.com/games/action/hollow-knight-silksong-sinks-to-mixed-steam-review-status-among-chinese-gamers-over-its-bafflingly-bad-translation-with-team-cherry-promising-to-improve-it)
+- [UNDYING 한국어 리뷰](https://steamcommunity.com/app/638990/reviews/?l=koreana&browsefilter=toprated)
+- [GamesRadar 헤드라인](https://www.gamesradar.com/games/roguelike/slay-the-spire-2-plummets-to-66-percent-positive-lifetime-steam-reviews-as-players-seethe-after-first-major-update-preventing-players-from-deckbuilding-in-a-deckbuilder/)
+- [Steam 포럼: Mewgenics](https://steamcommunity.com/app/686060/discussions/0/800090026542271473/)
+- [Destructoid](https://www.destructoid.com/hollow-knight-silksongs-reviews-are-slowly-eroding-as-players-find-it-too-difficult)
+- [Steam 리뷰: Blue Prince 1](https://steamcommunity.com/id/ADHunter/recommended/1569580)
+- [Steam 리뷰: Blue Prince 2](https://steamcommunity.com/id/bartsimpsonVEVO/recommended/1569580)
+- [GameBrief: how to fish review](https://www.gamebrief.net/blog/how-to-fish-review-2026)
+- [Steam 포럼: Schedule I](https://steamcommunity.com/app/3164500/discussions/1/599651516483111754)
+- [Shane the Gamer](https://www.shanethegamer.com/pc-mac/meccha-chameleon-cheaters-auto-paint-models-by-scanning-images/)
+- [Steam 부정 리뷰: Slay the Spire 2](https://steamcommunity.com/app/2868840/negativereviews/?browsefilter=toprated)
+- [Mein-MMO](https://mein-mmo.de/en/hades-ii-is-grand-but-it-probably-wont-reach-the-god-tier-on-steam-due-to-one-thing,1529587/)
+- [Steam 리뷰: Subnautica 2](https://steamcommunity.com/app/1962700/reviews/?browsefilter=toprated)
+- [App Store US: Pixel Flow!](https://apps.apple.com/us/app/pixel-flow/id6751056652?see-all=reviews&platform=ipad)
+- [Google Play 리뷰: Capybara Go!](https://play.google.com/store/apps/details?id=com.habby.capybara&hl=en_US)
+- [Nintendo Life](https://www.nintendolife.com/news/2026/11/woke-up-to-a-st-show-binding-of-isaac-dev-shocked-to-find-genai-music-in-repentanceplus)
+- [Dexerto: big walk review bombed after house house](https://www.dexerto.com/gaming/big-walk-review-bombed-after-house-house-admits-ai-touched-well-under-0-1-of-code-3427480/)
+- [MMOs.com](https://mmos.com/news/industry/big-walk-house-house-generative-ai-steam-backlash)
+- [Kotaku: slay the spire 2 is getting review](https://kotaku.com/slay-the-spire-2-is-getting-review-bombed-again-this-time-because-of-chuds-2000693961)
+- [ComicBook: steam pc game review bombed slay the](https://comicbook.com/gaming/news/steam-pc-game-review-bombed-slay-the-spire-2/)
+- [Game Rant: steam games review bombed over ai content](https://gamerant.com/steam-games-review-bombed-over-ai-content-ranked/)
+- [Kotaku: slay spire 2 steam review bomb china](https://kotaku.com/slay-spire-2-steam-review-bomb-china-update-2000688520)
+- [GamesRadar: slay the spire 2 devs were caught](https://www.gamesradar.com/games/roguelike/slay-the-spire-2-devs-were-caught-off-guard-by-13-000-negative-steam-review-spike-it-was-much-more-extreme-than-any-previous-types-of-negative-feedback/)
+- [vgtimes](https://vgtimes.com/gaming-news/151241-if-you-dont-know-how-to-balance-dont-do-it-chinese-players-review-bombed-slay-the-spire-2.html)
+- [PC Gamer: still in early access hyper light breakers](https://www.pcgamer.com/games/roguelike/still-in-early-access-hyper-light-breakers-ending-development-and-laying-off-staff-this-was-not-our-ideal-path-but-rather-the-only-one-available-given-the-circumstances)
+- [VGC: development ends on hyper light breaker as](https://www.videogameschronicle.com/news/development-ends-on-hyper-light-breaker-as-studio-heart-machine-says-its-making-layoffs)
+- [Engadget](https://www.engadget.com/gaming/silksong-reviews-drop-to-mostly-negative-for-chinese-players-due-to-confusing-translations-162631762.html)
+- [Notebookcheck: Hollow Knight Silksong is getting review bombed](https://www.notebookcheck.net/Hollow-Knight-Silksong-is-getting-review-bombed-for-bad-Chinese-translations.1107440.0.html)
+- [arXiv](https://arxiv.org/pdf/2609.23104)
+- [PC Gamer: silksongs disastrous chinese translation has received an](https://www.pcgamer.com/games/action/silksongs-disastrous-chinese-translation-has-received-an-official-fan-made-overhaul-and-its-just-been-pushed-live-on-pc-with-patch-4)
+- [GamesRadar: silksong player reviews are several points and](https://www.gamesradar.com/games/action/silksong-player-reviews-are-several-points-and-a-whole-steam-tier-below-hollow-knight-and-i-dont-know-if-its-the-brutal-difficulty-or-if-the-first-game-is-just-that-good)
+- [finalboss.io](https://finalboss.io/steam-ai-disclosures-hit-49-9-what-buyers-should-check)
+- [Dexerto: almost half of all new steam games](https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/)
+- [Game Informer: every winner of the indie game awards](https://gameinformer.com/round-up/2025/12/22/every-winner-of-the-indie-game-awards-2025-including-game-of-the-year)
+- [Yahoo/PC Gamer: mega crit responds panic over](https://tech.yahoo.com/gaming/articles/mega-crit-responds-panic-over-194248632.html)
+- [Yahoo/PC Gamer: mega crit co founder says](https://tech.yahoo.com/gaming/articles/mega-crit-co-founder-says-220652888.html)
+- [GameBrief: slay the spire 2 review](https://www.gamebrief.net/blog/slay-the-spire-2-review-2026)
+- [Explosion](https://www.explosion.com/186816/slay-the-spire-2-survives-review-bomb-with-sales-mostly-intact/)
+- [Game Rant: helldivers 2 review bombed why easy anti](https://gamerant.com/helldivers-2-review-bombed-why-easy-anti-cheat/)
+- [Notebookcheck: Denuvo blocks Pragmata Steam Deck and Linux](https://www.notebookcheck.net/Denuvo-blocks-Pragmata-Steam-Deck-and-Linux-players-as-reviews-slam-anti-piracy-DRM.1276439.0.html)
+- [Vaporlens](https://vaporlens.app/app/4704690/meccha_chameleon)
+- [PC Gamer: amazon expected this co op party game](https://www.pcgamer.com/games/amazon-expected-this-co-op-party-game-to-draw-in-100-000-active-players-but-it-hit-an-all-time-peak-of-just-320-on-steam-and-now-its-closing-for-good-just-6-months-after-it-launched)
+- [Notebookcheck: Highguard is shutting down on March 12](https://www.notebookcheck.net/Highguard-is-shutting-down-on-March-12-after-failing-to-maintain-a-large-enough-player-base.1241185.0.html)
+- [TechRadar: highguard will shut down just 45 days](https://www.techradar.com/gaming/highguard-will-shut-down-just-45-days-after-launch-we-are-witnessing-the-era-of-two-month-lifespan-shooters)
+- [Instant Gaming](https://news.instant-gaming.com/en/articles/16537-king-of-meat-amazon-s-latest-co-op-game-has-had-a-disastrous-game-launch)
+- [TechRadar: amazon is shutting down king of meat](https://www.techradar.com/gaming/amazon-is-shutting-down-king-of-meat-promising-a-full-refund-for-all-players)
+- [GamesRadar: splitgate 2 launches to mixed steam reviews](https://www.gamesradar.com/games/fps/splitgate-2-launches-to-mixed-steam-reviews-as-players-call-out-pricey-microtransactions-right-after-the-games-creator-said-the-state-of-multiplayer-fps-games-is-tragically-stale)
+- [OpenCritic](https://opencritic.com/news/17505/spiltgate-2-opens-to-mixed-steam-reviews-over-microtransactions-downgraded-game-design)
+- [ComicBook: mindseye user reviews negative bugs](https://comicbook.com/gaming/news/mindseye-user-reviews-negative-bugs)
+- [VGC: mindseye studio heartbroken over buggy launch as](https://www.videogameschronicle.com/news/mindseye-studio-heartbroken-over-buggy-launch-as-playstation-issues-refunds)
+- [GamesRadar: despite more than usd60 million in investments](https://gamesradar.com/games/fps/despite-more-than-usd60-million-in-investments-shroud-backed-fps-spectre-divide-and-its-dev-are-shutting-down-after-the-first-season-failed-to-cover-day-to-day-costs)
+- [Dexerto: shrouds spectre divide playercount nosedives with thousands](https://dexerto.com/gaming/shrouds-spectre-divide-playercount-nosedives-with-thousands-of-negative-reviews-2907727)
+- [PC Gamer: spectre divide and its studio are shutting](https://pcgamer.com/games/fps/spectre-divide-and-its-studio-are-shutting-down-after-just-six-months-the-industry-is-in-a-tough-spot-right-now)
+- [Game Informer: splitgate 2 returning to beta following poor](https://gameinformer.com/2025/07/22/splitgate-2-returning-to-beta-following-poor-launch-reception-as-developer-1047-games)
+- [PC Guide](https://www.pcguide.com/news/indie-game-publisher-blames-steam-approval-delay-and-tidal-wave-of-ai-slop-after-game-peaks-at-just-15-players/)
+- [Dexerto: publisher blames ai slop on steam as](https://www.dexerto.com/gaming/publisher-blames-ai-slop-on-steam-as-their-game-only-gets-15-players-at-launch-3424285/)
+- [GameSpark](https://en.gamespark.jp/article/2026/12/03/2946.html)
+- [VGC: 83 of steam games released last month](https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/)
+- [eXputer 포럼](https://forums.exputer.com/threads/steam-now-warns-you-if-an-%E2%80%98early-access%E2%80%99-pc-game-might-be-abandoned.1512/)
+- [GamerOfPassion](https://gamerofpassion.com/steam-early-access-study/)
+- [AppsHunter: Block Blast!](https://appshunter.io/ios/app/block-blast/id1617391485/reviews)
+- [Glotier](https://glotier.com/games/block-blast)
+- [App Store HR: Block Blast!](https://apps.apple.com/hr/app/block-blast/id1617391485?see-all=reviews&platform=iphone)
+- [AppsHunter: Color Block Jam](https://appshunter.io/ios/app/6504332779/reviews?sort=2)
+- [Google Play: Pixel Flow!](https://play.google.com/store/apps/details?id=com.loomgames.pixelflow&hl=en)
+- [AppsHunter: Archero 2](https://appshunter.io/ios/app/archero-2/id6502820653/reviews)
+- [WAME](https://www.wame.is/game/5507)
+- [게임뷰](https://www.gamevu.co.kr/news/articleView.html?idxno=55627)
+- [인벤](https://www.inven.co.kr/webzine/news/?news=313497)
+- [경향게임스: idxno=301156](https://www.khgames.co.kr/news/articleView.html?idxno=301156)
+- [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=419072)
+- [MobileGamer.biz](https://mobilegamer.biz/asa-bans-misleading-mobile-game-ads-from-king-scopely-dark-war-survival-publisher-and-more/)
+- [AdRanking](https://adranking.co.uk/news/asa-rulings-4-november-2026/)
+- [PPC Land](https://ppc.land/uk-watchdog-bans-3-kingshot-mobile-game-ads-over-misleading-gameplay/)
+- [미디어오늘](https://www.mediatoday.co.kr/news/articleView.html?idxno=328086)
+- [GamesRadar: peak devs say we have no plans](https://www.gamesradar.com/games/co-op/peak-devs-say-we-have-no-plans-to-go-to-mobile-as-fans-spot-another-fake-version-this-time-on-the-app-store-they-take-forever-to-get-removed/)
+- [App Store US: BALL x PIT](https://apps.apple.com/us/app/ball-x-pit/id6738703497?see-all=reviews&platform=ipad)
+- [App Store AU: BALL x PIT](https://apps.apple.com/au/app/ball-x-pit/id6738703497?see-all=reviews&platform=iphone)
+- [App Store US: Balatro](https://apps.apple.com/us/app/balatro/id6502453075?see-all=reviews&platform=iphone)
+- [Google Play: Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley&hl=en_US)
+- [네이트: 20260128n36460](https://news.nate.com/view/20260128n36460)
+- [Gamemeca EN](https://www.gamemeca.com/en/view.php?gid=1782300)
+- [소비자가 만드는 신문: idxno=765117](https://www.consumernews.co.kr/news/articleView.html?idxno=765117)
+- [다음](https://v.daum.net/v/bIMj6JqFHy)
+- [서플](https://supple.kr/news/cmtvbleu2004a27nnlcmalmnx)
+- [나무위키: Doloc Town](https://namu.wiki/w/Doloc%20Town)
+- [나무위키: 한글패치](https://namu.wiki/w/%ED%95%9C%EA%B8%80%ED%8C%A8%EC%B9%98)
+- [에펨코리아](https://www.fmkorea.com/best/9663425624)
+- [디지털데일리: 2025101417144080303](https://www.ddaily.co.kr/page/view/2025101417144080303)
+- [EBN](https://www.ebn.co.kr/news/articleView.html?idxno=1726957)
+- [경향게임스: idxno=243171](https://www.khgames.co.kr/news/articleView.html?idxno=243171)
+- [디지털데일리: 2025013109333959447](https://m.ddaily.co.kr/page/view/2025013109333959447)
+- [게임플: idxno=214753](https://www.gameple.co.kr/news/articleView.html?idxno=214753)
+- [arca.live](https://arca.live/b/lobotomycoperation/71402275)
+- [게임메카](https://www.gamemeca.com/view.php?gid=1775742)
+- [Steam 뉴스: Legend of Mortal](https://store.steampowered.com/news/app/1859910/view/527590540141659218?l=koreana)
+- [네이트: 20260128n37514](https://news.nate.com/view/20260128n37514)
+- [네이트: 20260128n37997](https://news.nate.com/view/20260128n37997)
+- [nyangcorp](https://nyangcorp.com/games/guide/steam-game-cheap-buying-guide)
+- [games.gg](https://games.gg/news/steam-regional-pricing-overhaul-35-currencies/)
+- [이코노미데일리](https://www.economidaily.com/view/20251014154226354)
+- [더퍼블릭](https://www.thepublic.kr/news/articleView.html?idxno=105965)
+- [소비자가 만드는 신문: idxno=671897](https://www.consumernews.co.kr/news/articleView.html?idxno=671897)
+- [GamesRadar: valve makes major change to steam user](https://www.gamesradar.com/games/valve-makes-major-change-to-steam-user-reviews-with-new-language-specific-scores-enabled-by-default-which-could-explain-or-minimize-review-bombs)
+- [Steam 뉴스: 언어별 리뷰 점수](https://store.steampowered.com/oldnews/21695)
+- [Steamworks: 노출](https://partner.steamgames.com/doc/marketing/visibility)
+- [GamingOnLinux](https://www.gamingonlinux.com/2025/08/valve-announce-language-specific-user-review-scores-for-steam-games)
+- [Steam 스토어: Megabonk](https://store.steampowered.com/app/3405340/)
+- [게임플: idxno=213853](https://www.gameple.co.kr/news/articleView.html?idxno=213853)
+- [GameDev.net](https://gamedev.net/news/923-boosting-steam-reviews-post-release-leads-to-increased-conversion-rates-says/)
+- [player.one](https://www.player.one/subnautica-2-helps-krafton-achieve-record-q2-performance-following-unknown-worlds-breakup-163761)
+- [GameDev Reports](https://gamedevreports.substack.com/p/gamediscoverco-steam-refunds-research)
+- [Game Developer](https://www.gamedeveloper.com/business/analysis-what-s-with-steam-refunds-and-short-games-)
+- [80.lv](https://80.lv/articles/steams-refund-rate-is-out-of-control/)
+- [MCV/DEVELOP](https://mcvuk.com/business-news/pc/not-fun-and-accidental-purchase-top-facepunch-and-rocketwerkz-steam-refund-request-reasons)
+- [Steamworks: 환불](https://partner.steamgames.com/doc/finance/refunds)
+- [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0747563223003060)
+- [WutsHot](https://www.wutshot.com/a/steam-s-most-negative-reviews-left-by-players-with-100s-of-hours-of-playtime)
+- [PakGamersHub](https://www.pakgamershub.com/steam-players-with-hundreds-of-hours-are-more-likely-to-leave-negative-reviews-a-surprising-study-revealed/)
+- [Steam Page Analyzer](https://www.steampageanalyzer.com/blog/why-players-quit-first-two-hours-steam)
+- [Medium](https://medium.com/@slinceblue/overwhelmed-by-negativity-c0bc1079b5f2)
+- [Steam 스토어: Mewgenics](https://store.steampowered.com/app/686060/Mewgenics/)
+- [Steam 스토어: Windrose](https://store.steampowered.com/app/3041230/Windrose/)
+- [Steam 스토어: Mina the Hollower](https://store.steampowered.com/app/1875580/Mina_the_Hollower/)
+- [Steam 스토어: Vampire Crawlers](https://store.steampowered.com/app/3265700/Vampire_Crawlers_The_Turbo_Wildcard_from_Vampire_Survivors/)
+- [Steam 스토어: Subnautica 2](https://store.steampowered.com/app/1962700/Subnautica_2/)
+- [SteamDB on X](https://x.com/SteamDB/status/2066549555248677046)
+- [SteamDB](https://steamdb.info/app/4704690/charts/)
+- [Raijin.gg](https://raijin.gg/app/4704690/MECCHA_CHAMELEON)

@@ -59,15 +59,15 @@ Subnautica 2(서브노티카 2)의 한 리뷰어는 "문제는 Krafton이지, �
 
 ### 모바일에서 칭찬받는 요소
 
-모바일 호평은 광고에 끌려다니지 않는 구조에 모이며, 이번에 확인된 그런 게임 3종(Balatro, BALL x PIT, Vampire Survivors)은 별점 4.6–5.0★이다. Balatro(발라트로)는 미국 App Store에서 약 10.5만 건 평가로 약 5.0★이다(공식, [App Store US](https://apps.apple.com/us/app/balatro/id6502453075?see-all=reviews&platform=iphone)).
+모바일 호평은 광고에 끌려다니지 않는 구조에 모이며, 이번에 별점이 확인된 그런 게임 3종은 4.6–5.0★이다. Balatro(발라트로)는 미국 App Store에서 약 10.5만 건 평가로 약 5.0★이다(공식, [App Store US](https://apps.apple.com/us/app/balatro/id6502453075?see-all=reviews&platform=iphone)). Vampire Survivors(뱀파이어 서바이버즈)는 약 5천 건 평가로 4.6★이고, BALL x PIT는 아래처럼 4.7★이다(공식, 스토어 국가 미상, [App Store](https://apps.apple.com/app/id6444525702)).
 
-**추가 결제 없는 1회 구매.** Engadget은 Balatro를 "거의 완벽한 모바일 포트"라 부르며 "거슬리는 광고나 추가 구매가 전혀 없다"고 썼다(2024, [Engadget](https://www.engadget.com/gaming/balatro-is-an-almost-perfect-mobile-port-163050971.html)). Balatro는 2025년 미국 iPhone 유료 게임 2위였다([9to5Mac](https://9to5mac.com/2025/12/10/here-are-iphones-most-downloaded-apps-and-games-of-2025/)). 애플 코리아의 2025년 iPhone 유료 게임 목록에도 Balatro와 Stardew Valley(스타듀 밸리)가 올랐다(공식, [App Store KR](https://apps.apple.com/kr/iphone/room/6756371615)).
+**추가 결제 없는 1회 구매.** Engadget은 Balatro를 "거의 완벽한 모바일 포트"라 부르며 "거슬리는 광고나 추가 구매가 전혀 없다"고 썼다(2024, [Engadget](https://www.engadget.com/gaming/balatro-is-an-almost-perfect-mobile-port-163050971.html)). Balatro는 2025년 미국 iPhone 유료 게임 2위였다([9to5Mac](https://9to5mac.com/2025/12/10/here-are-iphones-most-downloaded-apps-and-games-of-2025/)).
 
 **무료 체험 + 단일 해금.** BALL x PIT 모바일은 무료로 해 보고, 광고 없이, $9.99 인앱 결제 한 번으로 전체를 여는 구조다(공식, [BALLxPIT on X](https://x.com/BALLxPIT/status/2025979344099651670)). Google Play 4.7★(약 1.5만 리뷰), 100만+ 다운로드를 기록했고 App Store Awards 2026 iPhone 올해의 게임을 받았다([Google Play](https://play.google.com/store/apps/details?id=com.devolverdigital.ballxpit); [9to5Mac](https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/)). Balatro도 무료 'Try Before You Buy' 앱을 따로 둔다([App Store PH](https://apps.apple.com/ph/app/balatro-try-before-you-buy/id6738704169)).
 
 **터치에 맞춘 조작.** BALL x PIT는 공이 자동 발사돼 터치 조작에 잘 맞을 것이란 기대를 받았다([Yahoo Tech](https://tech.yahoo.com/gaming/article/ball-x-pit-land-ios-175159659.html)). 실제로 호주 App Store 리뷰어는 조작이 모바일에 잘 맞는다고 평했다([App Store AU 리뷰](https://apps.apple.com/au/app/ball-x-pit/id6738703497?see-all=reviews&platform=iphone)).
 
-**선택형 광고와 유료 광고 제거.** Vampire Survivors(뱀파이어 서바이버즈)의 광고는 부활 1회와 보너스 골드에만 쓰여 "완전히 선택적이고 거슬리지 않는다"는 평을 받았다(2022 출시, [Common Sense Media](https://www.commonsensemedia.org/app-reviews/vampire-survivors)). 다만 광고 안내 자체를 돈 내고 끌 방법이 없다는 지적도 있었다([TouchArcade](https://toucharcade.com/2022/12/09/vampire-survivors-mobile-review-controller-cloud-save-sync-dlc-unlock-iphone-ipad-pro/)). Pixel Flow! 리뷰어는 "너무 많이 해서 광고 제거를 산 몇 안 되는 게임"이라고 썼다([App Store US](https://apps.apple.com/us/app/pixel-flow/id6751056652?see-all=reviews&platform=ipad)).
+**선택형 광고와 유료 광고 제거.** Vampire Survivors의 광고는 부활 1회와 보너스 골드에만 쓰여 "완전히 선택적이고 거슬리지 않는다"는 평을 받았다(2022 출시, [Common Sense Media](https://www.commonsensemedia.org/app-reviews/vampire-survivors)). 다만 광고 안내 자체를 돈 내고 끌 방법이 없다는 지적도 있었다([TouchArcade](https://toucharcade.com/2022/12/09/vampire-survivors-mobile-review-controller-cloud-save-sync-dlc-unlock-iphone-ipad-pro/)). Pixel Flow! 리뷰어는 "너무 많이 해서 광고 제거를 산 몇 안 되는 게임"이라고 썼다([App Store US](https://apps.apple.com/us/app/pixel-flow/id6751056652?see-all=reviews&platform=ipad)).
 
 **공정하다고 느끼는 과금.** Forge Master는 강제 광고가 없다는 점으로 칭찬받았다([WAME](https://www.wame.is/game/5507); [App Store](https://apps.apple.com/us/app/forge-master-idle-rpg/id6746636289)). 이 게임은 2026년 Google Play 한국 '올해를 빛낸 인디 게임'에 뽑혔고, 구글은 강제 영상 광고나 공격적 과금 대신 제작·성장에 집중한 점을 들었다(공식, [Google Korea 블로그](https://blog.google/intl/ko-kr/products/android-play-hardware/googleplay-best-of-2026-kr/)). 다만 Forge Master도 P2W 여부는 의견이 갈린다(9장).
 
@@ -81,7 +81,7 @@ Capybara Go! 옹호 리뷰는 무료로 하든, 광고를 보든, 결제하든 �
 
 **한국어 지원.** Steam 한국어 리뷰에는 "빠른 한글 지원을 원합니다" 같은 요청이 꾸준히 달린다(날짜 미상, [UNDYING 한국어 리뷰](https://steamcommunity.com/app/638990/reviews/?l=koreana&browsefilter=toprated)). 게임메카는 한글 지원·번역 수정을 다루는 '[스팀 한글로]' 연재를 운영한다([게임메카](https://trees.gamemeca.com/view.php?gid=1760323)). 부산 인디 커넥트의 Valve 세션에서 한 앞서 해보기 협동 게임 개발자는 매출의 86%가 한국에서 나왔다고 밝혔다([Inven Global](https://www.invenglobal.com/articles/27761/developers-fear-ai-slop-and-clones-valve-answers-directly)).
 
-Valve는 현지화를 '닭과 달걀' 문제로 보고, 위시리스트 데이터로 수요부터 확인하라고 조언했다([Inven Global](https://www.invenglobal.com/articles/27761/developers-fear-ai-slop-and-clones-valve-answers-directly)). Valve 관계자가 현지화로 매출이 "최대 140%" 늘 수 있다고 했다는 보도도 있으나, Valve 원문은 확인되지 않았다(미확인, [Latis Global](https://latisglobal.com/en/blog-en/steam-importance-of-localization-and-self-publishing-guide/)). 
+Valve는 현지화를 '닭과 달걀' 문제로 보고, 위시리스트 데이터로 수요부터 확인하라고 조언했다([Inven Global](https://www.invenglobal.com/articles/27761/developers-fear-ai-slop-and-clones-valve-answers-directly)). Valve 관계자가 현지화로 매출이 "최대 140%" 늘 수 있다고 했다는 보도도 있으나, Valve 원문은 확인되지 않았다(미확인, [Latis Global](https://latisglobal.com/en/blog-en/steam-importance-of-localization-and-self-publishing-guide/)).
 
 Steam 설문에서 한국어 이용자 비중은 1.63%(2026-08)다(공식, 플랫폼 범위 불분명, [Steam 설문](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam?l=koreana)). 판단: 비중은 작지만, 한국어 지원이 한국 구매를 가른다는 신호는 일관된다.
 
@@ -91,7 +91,7 @@ Steam 설문에서 한국어 이용자 비중은 1.63%(2026-08)다(공식, 플�
 
 **스트리머 입소문.** Void Diver(보이드 다이버)는 2026-01-26 데모 공개 후 풍월량, 침착맨 등 유명 스트리머에게 입소문을 탔다([다음 뉴스](https://v.daum.net/v/20260519095050440); [디스이즈게임](https://www.thisisgame.com/articles/430259)). 위시리스트는 2주 만에 5만, 2026-05-19까지 12만 이상이 쌓였다(공식, [다음 뉴스](https://v.daum.net/v/20260519095050440)). 다만 짧은 공포 인디는 방송을 '보기만 하고' 사지 않는 효과 탓에 판매 전환이 어렵다는 지적도 있다([Com2uS ON](https://on.com2us.com/content/%EB%B2%84%ED%8A%9C%EB%B2%84/)).
 
-**착한 과금과 단품 구매.** 한국 큐레이션도 같은 쪽을 향한다. 2026년 구글 플레이 한국 인디 상은 강제 광고 없는 Forge Master였고, 애플 코리아의 2025년 유료 순위에는 Balatro와 Stardew Valley가 올랐다(공식, [Google Korea 블로그](https://blog.google/intl/ko-kr/products/android-play-hardware/googleplay-best-of-2026-kr/); [App Store KR](https://apps.apple.com/kr/iphone/room/6756371615)).
+**착한 과금과 단품 구매.** 한국 큐레이션도 같은 쪽을 향한다. 2026년 구글 플레이 한국 인디 상은 강제 광고 없는 Forge Master였고, 애플 코리아의 2025년 iPhone 유료 게임 순위에는 Balatro와 Stardew Valley(스타듀 밸리) 같은 단품 게임이 들었다(공식, [Google Korea 블로그](https://blog.google/intl/ko-kr/products/android-play-hardware/googleplay-best-of-2026-kr/); [App Store KR](https://apps.apple.com/kr/iphone/room/6756371615)).
 
 **현금 환불이라는 신뢰.** 넥슨이 2026-01-28 메이플 키우기의 유료 결제 전액 환불을 발표하자, 업계는 '이례적'이라고 평했다(공식, [네이트](https://news.nate.com/view/20260128n36460); [네이트](https://news.nate.com/view/20260129n37490)). 이후 이용자들은 111퍼센트의 재화 보상을 넥슨의 전액 환불과 비교하며 비판했다([시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=419072)). 판단: 한국 이용자는 사과문보다 현금 환불과 정확한 확률 공개 같은 '집행되는 신뢰'를 반긴다.
 
@@ -106,3 +106,73 @@ Steam 설문에서 한국어 이용자 비중은 1.63%(2026-08)다(공식, 플�
 
 ### 이 섹션의 출처
 
+- [Instant Gaming, SteamDB 인용](https://news.instant-gaming.com/en/articles/16901-the-highest-rated-steam-games-of-2025)
+- [Windrose Steam 스토어](https://store.steampowered.com/app/3041230/Windrose/)
+- [GamesRadar 보도](https://www.gamesradar.com/games/open-world/open-world-pirate-survival-game-windrose-launches-to-69-000-steam-players-and-88-percent-positive-reviews-scratches-that-black-flag-itch-in-the-best-way/)
+- [Vaporlens 집계](https://vaporlens.app/app/3241660/r_e_p_o)
+- [GamesRadar 헤드라인](https://www.gamesradar.com/games/roguelike/i-cant-pry-myself-from-the-computer-new-roguelike-hailed-as-a-mix-of-vampire-survivors-and-risk-of-rain-2-and-im-starting-to-see-why-it-has-4-000-very-positive-steam-reviews-after-just-one-week)
+- [GamesRadar: a new shooter is gaining on battlefield](https://www.gamesradar.com/games/third-person-shooter/a-new-shooter-is-gaining-on-battlefield-6-and-arc-raiders-on-steams-top-sellers-and-its-only-usd18-escape-from-duckov-is-a-pve-riff-on-escape-from-tarkov-with-180-000-peak-players)
+- [Perthro](https://perthro.io/blog/2026-07-27-mina-the-hollower-review-deep-dive-critic-scores)
+- [Ayregon via OpenCritic](https://opencritic.com/ayregon/review/18352/blue-prince)
+- [App Store AU: BALL x PIT](https://apps.apple.com/au/app/ball-x-pit/id6738703497?see-all=reviews&platform=iphone)
+- [Engadget: balatro is an almost perfect mobile port](https://www.engadget.com/gaming/balatro-is-an-almost-perfect-mobile-port-163050971.html)
+- [UNDYING 한국어 리뷰](https://steamcommunity.com/app/638990/reviews/?l=koreana&browsefilter=toprated)
+- [PC Gamer: duck themed extraction shooter escape from duckov](https://www.pcgamer.com/games/action/duck-themed-extraction-shooter-escape-from-duckov-sold-500-000-steam-copies-in-its-first-3-days)
+- [Massively OP](https://massivelyop.com/2026/04/15/windroses-initial-early-access-saw-positive-player-response-and-over-69k-steam-concurrency/)
+- [TechTimes](https://www.techtimes.com/articles/325314/20260824/how-fish-crosses-268k-steam-players-landfall-model-beats-aaa-budgets-again.htm)
+- [GameDiscoverCo via GameDev Reports](https://gamedevreports.substack.com/p/gamediscoverco-how-steam-fans-play)
+- [80.lv](https://80.lv/articles/this-indie-co-op-horror-goes-viral-seeing-over-230k-concurrent-players)
+- [Notebookcheck](https://www.notebookcheck.net/Survival-mayhem-and-co-op-madness-New-Steam-hit-reaches-100K-players-and-15K-reviews-92-positive-within-a-few-days.1044252.0.html)
+- [XDA](https://www.xda-developers.com/valve-has-announced-the-winners-of-the-2025-steam-awards-and-one-game-took-two-trophies-home/)
+- [Wikipedia](https://en.wikipedia.org/wiki/Friendslop)
+- [PC Gamer: any update is a bonus not a](https://pcgamer.com/games/adventure/any-update-is-a-bonus-not-a-right-peak-devs-snap-back-at-ungrateful-players-demanding-more-updates-neither-us-or-aggro-crab-are-live-service-studios)
+- [GamesRadar: baldurs gate 3 publishing director joins palworld](https://www.gamesradar.com/games/roguelike/baldurs-gate-3-publishing-director-joins-palworld-dev-fps-legend-shroud-and-thousands-of-positive-players-on-steam-on-the-megabonk-hype-train-its-the-perfect-brain-rot)
+- [Engadget: ball x pits deeply satisfying grind keeps](https://www.engadget.com/gaming/ball-x-pits-deeply-satisfying-grind-keeps-me-coming-back-for-more-171000754.html)
+- [ixbt](https://ixbt.games/en/news/2026/04/23/410972-vampire-crawlers-poluchila-98-polozhitelnykh-otzyvov-v-steam-i-stala-khitom.html)
+- [GamesRadar: hope you saved room after slay the](https://www.gamesradar.com/games/roguelike/hope-you-saved-room-after-slay-the-spire-2-because-the-vampire-survivors-deckbuilder-is-already-overwhelmingly-positive-on-steam-after-4-000-reviews/)
+- [Kotaku](https://kotaku.com/hades-2-steam-reviews-story-ending-roguelike-2000633239)
+- [Mein-MMO](https://mein-mmo.de/en/hades-ii-is-grand-but-it-probably-wont-reach-the-god-tier-on-steam-due-to-one-thing,1529587/)
+- [TheGamer](https://www.thegamer.com/mina-the-hollower-release-beats-shovel-knight-record-player-count/)
+- [playority](https://playority.net/en/gioco/mewgenics/)
+- [niklasnotes](https://niklasnotes.com/dashboard/game/1657/mewgenics)
+- [Insider Gaming: schedule i continues soar patch notes fifth](https://insider-gaming.com/schedule-i-continues-soar-patch-notes-fifth/)
+- [Yahoo](https://tech.yahoo.com/gaming/articles/schedule-0-3-4-adds-100644896.html)
+- [Explosion](https://www.explosion.com/221647/schedule-i-holds-97-positive-score-as-special-customers-lands/)
+- [PC Gamer: peak devs accidentally released a patch that](https://www.pcgamer.com/games/adventure/peak-devs-accidentally-released-a-patch-that-made-a-number-of-players-totally-unable-to-play-so-now-theres-a-new-public-beta-steam-branch-for-everyone-to-mess-around-in-safely)
+- [TechRadar](https://www.techradar.com/gaming/hollow-knight-silksongs-first-post-launch-patch-arrives-next-week-and-will-address-early-game-difficulty-with-some-slight-balance-adjustments)
+- [PC Gamer: silksongs disastrous chinese translation has received an](https://www.pcgamer.com/games/action/silksongs-disastrous-chinese-translation-has-received-an-official-fan-made-overhaul-and-its-just-been-pushed-live-on-pc-with-patch-4)
+- [Steam 리뷰: Subnautica 2](https://steamcommunity.com/app/1962700/reviews/?browsefilter=toprated)
+- [TrendingNow](https://trendingnow.games/reviews/blue-prince-review)
+- [Insider Gaming: 2025 steam awards all award winners](https://insider-gaming.com/2025-steam-awards-all-award-winners/)
+- [App Store US: Balatro](https://apps.apple.com/us/app/balatro/id6502453075?see-all=reviews&platform=iphone)
+- [App Store: Vampire Survivors](https://apps.apple.com/app/id6444525702)
+- [9to5Mac: here are iphones most downloaded apps and](https://9to5mac.com/2025/12/10/here-are-iphones-most-downloaded-apps-and-games-of-2025/)
+- [BALLxPIT on X](https://x.com/BALLxPIT/status/2025979344099651670)
+- [Google Play: BALL x PIT](https://play.google.com/store/apps/details?id=com.devolverdigital.ballxpit)
+- [9to5Mac: 2026 app store awards winners](https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/)
+- [App Store PH: Balatro Try Before You Buy](https://apps.apple.com/ph/app/balatro-try-before-you-buy/id6738704169)
+- [Yahoo Tech](https://tech.yahoo.com/gaming/article/ball-x-pit-land-ios-175159659.html)
+- [Common Sense Media](https://www.commonsensemedia.org/app-reviews/vampire-survivors)
+- [TouchArcade](https://toucharcade.com/2022/12/09/vampire-survivors-mobile-review-controller-cloud-save-sync-dlc-unlock-iphone-ipad-pro/)
+- [App Store US: Pixel Flow!](https://apps.apple.com/us/app/pixel-flow/id6751056652?see-all=reviews&platform=ipad)
+- [WAME](https://www.wame.is/game/5507)
+- [App Store: Forge Master](https://apps.apple.com/us/app/forge-master-idle-rpg/id6746636289)
+- [Google Korea 블로그](https://blog.google/intl/ko-kr/products/android-play-hardware/googleplay-best-of-2026-kr/)
+- [App Store US: Capybara Go!](https://apps.apple.com/us/app/capybara-go/id6596787726?see-all=reviews&platform=iphone)
+- [AppsHunter: Archero 2](https://appshunter.io/ios/app/archero-2/id6502820653/reviews)
+- [Glotier](https://glotier.com/games/pixel-flow)
+- [GameDiscoverCo](https://newsletter.gamediscover.co/p/how-localization-affects-game-discovery)
+- [게임메카](https://trees.gamemeca.com/view.php?gid=1760323)
+- [Inven Global](https://www.invenglobal.com/articles/27761/developers-fear-ai-slop-and-clones-valve-answers-directly)
+- [Latis Global](https://latisglobal.com/en/blog-en/steam-importance-of-localization-and-self-publishing-guide/)
+- [Steam 설문](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam?l=koreana)
+- [ZDNet Korea: no=20250930094533](https://zdnet.co.kr/view/?no=20250930094533)
+- [네오위즈 보도자료](https://www.neowiz.com/kr/media/press-release-detail/3378)
+- [ZDNet Korea: no=20251218100733](https://zdnet.co.kr/view/?no=20251218100733)
+- [다음 뉴스](https://v.daum.net/v/20260519095050440)
+- [디스이즈게임](https://www.thisisgame.com/articles/430259)
+- [Com2uS ON](https://on.com2us.com/content/%EB%B2%84%ED%8A%9C%EB%B2%84/)
+- [App Store KR: 2025 유료 게임 순위](https://apps.apple.com/kr/iphone/room/6756371615)
+- [네이트: 20260128n36460](https://news.nate.com/view/20260128n36460)
+- [네이트: 20260129n37490](https://news.nate.com/view/20260129n37490)
+- [시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=419072)
