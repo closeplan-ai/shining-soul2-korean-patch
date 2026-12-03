@@ -104,7 +104,7 @@ Gamble With Your Friends도 이후 평균 동접이 약 1.1만~1.4만 명으로 
 
 숏폼 조회의 위시리스트 전환율은 보통 1% 미만이다. 한 캠페인은 57.1만 회 조회로 위시리스트 약 2,900개(약 0.5%)를 얻었다(업체 가이드, [presskit.gg](https://presskit.gg/field-guides/tiktok-indie-game-marketing); [The Game Marketer](https://www.thegamemarketer.com/insight-posts/tiktok-marketing-for-indie-games-turn-views-into-steam-wishlists)).
 
-그래도 여러 영상이 동시에 터지면 효과가 크다. DREADMOOR는 TikTok·Reels 세로 영상 여러 개가 함께 퍼져 합산 약 100만 노출을 낼 때 가장 크게 늘었고, 위시리스트 20만 개를 넘겼다(공식, 퍼블리셔 CMO 자체 보고, [Game World Observer](https://gameworldobserver.com/2026/05/21/case-study-how-dreadmoor-reached-200000-wishlists-and-where-they-came-from)). 크리에이터 IndieGameJoe의 게시물은 1주에 위시리스트 약 2.5만 개를 더했다.
+그래도 여러 영상이 동시에 터지면 효과가 크다. DREADMOOR의 최대 급증은 TikTok·Reels 세로 영상 여러 개가 동시에 퍼진 때(합산 약 100만 노출)였고, 위시리스트는 20만 개를 넘었다(공식, 퍼블리셔 CMO 자체 보고, [Game World Observer](https://gameworldobserver.com/2026/05/21/case-study-how-dreadmoor-reached-200000-wishlists-and-where-they-came-from)). 크리에이터 IndieGameJoe의 게시물은 1주에 위시리스트 약 2.5만 개를 더했다.
 
 유료 광고는 위시리스트당 약 1~3달러가 든다. 레딧 실사례로 This Grand Life 2는 4,365달러를 써 위시당 1.10달러를 기록했다(개발자 자체 보고, [Steampageanalyzer](https://www.steampageanalyzer.com/blog/video-game-advertising-costs); [Immutable](https://www.immutable.com/guides/steam-ads)). 위시당 약 3달러를 넘으면 확대를 멈추라는 경험칙이 통용된다([StraySpark](https://www.strayspark.studio/blog/2026-indie-game-marketing-playbook-market-before-build)).
 
