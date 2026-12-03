@@ -1,6 +1,6 @@
 ## 아트·디자인 트렌드
 
-2026년 인디 히트는 화려한 그래픽보다 '싸지만 한눈에 읽히는' 비주얼과, 한 줄로 설명되는 장난감 같은 메커닉으로 팔렸다. 2026년 최다 판매 인디 Meccha Chameleon은 2인이 약 2개월 만에 만든 $5–6 게임이며, MS 그림판풍 그래픽을 썼다 [Windows Central](https://www.windowscentral.com/gaming/the-viral-hit-of-2026-has-sold-15-million-copies-in-a-month-on-steam-costs-usd5-and-was-made-by-2-people). 1인 개발이라는 보도도 있어 팀 규모는 출처마다 다르다 [TechTimes](https://www.techtimes.com/articles/318581/20260617/meccha-chameleon-hits-3-million-steam-sales-solo-dev-tops-charts-one-week.htm).
+2026년 인디 히트는 화려한 그래픽보다 '싸지만 한눈에 읽히는' 비주얼과, 한 줄로 설명되는 장난감 같은 메커닉으로 팔렸다. 2026년 최다 판매 인디 Meccha Chameleon은 2인이 약 2개월 만에 만든 $5–6 게임이며, MS 그림판풍 그래픽을 썼다 [Windows Central](https://www.windowscentral.com/gaming/the-viral-hit-of-2026-has-sold-15-million-copies-in-a-month-on-steam-costs-usd5-and-was-made-by-2-people), [PCGamesN](https://www.pcgamesn.com/meccha-chameleon/paint-hide-and-seek). 1인 개발이라는 보도도 있어 팀 규모는 출처마다 다르다 [TechTimes](https://www.techtimes.com/articles/318581/20260617/meccha-chameleon-hits-3-million-steam-sales-solo-dev-tops-charts-one-week.htm).
 
 아트 스타일과 판매의 인과를 직접 측정한 독립 연구는 이번 조사에서 찾지 못했다. 따라서 아래의 스타일·성과 연결은 사례에 근거한 판단이다.
 
@@ -14,8 +14,8 @@
 |---|---|---|---|
 | Meccha Chameleon(2026.6, $5–6) | 하얀 인형 같은 캐릭터를 플레이어가 그림판풍 도구로 칠해 배경에 숨는다. 찰흙 인형 같은 질감이며, 모나리자 재현 등으로 '플레이어가 만든 미술관'이 됐다 | 약 25일 1,500만 장(공식) | [PCGamesN](https://www.pcgamesn.com/meccha-chameleon/paint-hide-and-seek), [Sinful Shadows](https://sinfulshadows.com/news/meccha-chameleon-the-hide-and-seek-game-that-sold-7-million-copies-and-became-a-player-made-art-gallery), [Windows Central](https://www.windowscentral.com/gaming/the-viral-hit-of-2026-has-sold-15-million-copies-in-a-month-on-steam-costs-usd5-and-was-made-by-2-people) |
 | R.E.P.O.(2025) | 투박한 지오메트리, 낮은 텍스처 해상도, 거친 조명의 의도적 로파이(저신뢰 출처의 묘사) | 2025 Steam 총매출 약 $1.47억(추정) | [Nhance](https://nhance-school.com/articles/indie-games-2026-art), [GWO](https://gameworldobserver.com/2025/12/22/indie-projects-generated-a-quarter-of-the-total-game-revenue-on-steam-by-the-end-of-2025-analytics) |
-| PEAK(2025) | 프렌드슬롭 전형의 로파이 3D. 2026년엔 'PEAK 스타일' 에셋 제작 블렌더 강좌가 팔릴 만큼 하나의 양식이 됐다 | 26일 500만 장(공식) | [Wikipedia: Friendslop](https://en.wikipedia.org/wiki/Friendslop), [SavedPixel](https://savedpixel.com/blog/friendslop-art-style-blender-guide/), [Notebookcheck](https://www.notebookcheck.net/Peak-climbs-past-5-million-sales-in-under-a-month-earning-devs-millions-off-a-month-long-jam.1056949.0.html) |
-| Slay the Spire 2(2026.3, 얼리 액세스) | 원작의 괴짜 톤을 지키며 전면 재작화했다. Mega Crit은 원작 룩의 매력 요소를 먼저 분해한 뒤 다시 그렸다. 2024년 12월 공개 때는 일부 팬이 새 캐릭터 디자인에 반발했다 | 첫 주 300만 장+(보도), 최고 동접 574,638 | [Destructoid](https://www.destructoid.com/new-slay-the-spire-2-gameplay-drives-home-just-how-much-better-the-game-looks/), [Mega Crit](https://megacrit.com/news/2024-10-02-neowsletter-issue-3), [Steam 토론](https://steamcommunity.com/app/2868840/discussions/0/596262086078676223), [Abit.ee](https://abit.ee/en/games/slay-the-spire-2-mega-crit-roguelike-steam-early-access-card-game-sales-milestone-en) |
+| PEAK(2025) | 프렌드슬롭 전형의 로파이 3D. 2026년 블렌더 강좌가 'PEAK 스타일' 에셋 제작을 하나의 양식으로 내세울 정도다 | 26일 500만 장(공식) | [Wikipedia: Friendslop](https://en.wikipedia.org/wiki/Friendslop), [SavedPixel](https://savedpixel.com/blog/friendslop-art-style-blender-guide/), [Notebookcheck](https://www.notebookcheck.net/Peak-climbs-past-5-million-sales-in-under-a-month-earning-devs-millions-off-a-month-long-jam.1056949.0.html) |
+| Slay the Spire 2(2026.3, 얼리 액세스) | 원작의 괴짜 톤을 지키며 전면 재작화했다. Mega Crit은 원작 룩의 매력 요소를 먼저 분해한 뒤 다시 그렸다. 출시 전(2024년 12월) 팬 토론에서는 새 캐릭터 디자인에 대한 반발도 있었다 | 첫 주 300만 장+(보도), 최고 동접 574,638 | [Destructoid](https://www.destructoid.com/new-slay-the-spire-2-gameplay-drives-home-just-how-much-better-the-game-looks/), [Mega Crit](https://megacrit.com/news/2024-10-02-neowsletter-issue-3), [Steam 토론](https://steamcommunity.com/app/2868840/discussions/0/596262086078676223), [Abit.ee](https://abit.ee/en/games/slay-the-spire-2-mega-crit-roguelike-steam-early-access-card-game-sales-milestone-en) |
 | Mewgenics(2026.2) | 그로테스크한 굵은 선 손그림 벡터. 리뷰어는 이 비주얼이 처음 보는 사람을 "망설이게 할 수 있다"고 썼다 | 7일 100만 장, 콘솔 출시 전 200만 장+(공식) | [Ninja Refinery](https://www.ninjarefinery.com/quick-look-mewgenics/), [Game Developer](https://www.gamedeveloper.com/business/mewgenics-has-sold-1-million-copies-worldwide), [Niche Gamer](https://nichegamer.com/mewgenics-sold-over-two-million-copies-before-its-console-launch/) |
 | Megabonk(2025.9, 1인) | 개발자 목표는 "3D판 Vampire Survivors 클론"이었다. 팬들은 Vampire Survivors·Risk of Rain과 비교했다 | 2주 100만 장(공식) | [Kotaku](https://kotaku.com/megabonk-vampire-survivors-clone-steam-pc-2000627591), [PC Gamer](https://www.pcgamer.com/games/roguelike/vampire-survivors-like-megabonk-makes-megabucks-selling-a-million-copies-in-2-weeks-and-currently-has-more-daily-players-than-borderlands-4-on-steam-ill-be-eating-spaghetti-with-extra-sauce-tonight/) |
 | Bongo Cat(무료) | 작업 표시줄 위 고양이 마스코트가 사용자의 타이핑·클릭에 맞춰 두드린다 | 'Steam 4위' 보도. 실사용 약 7만 명 추정, 절반이 봇이라는 개발자 발언 보도 | [gamer.org](https://www.gamer.org/bongo-cat-isnt-a-game-so-why-is-it-steams-4-title/), [Desktamer](https://desktamer.com/blog/desktop-idle-games/) |
@@ -78,7 +78,7 @@ YapYap은 '게임잼에서 출발해 6주 만에 100만 장'이라는 헤드라�
 |---|---|---|---|---|---|
 | Meccha Chameleon(2026.6) | 협동 숨바꼭질 | 340,534 | 1,880(2026.12.1) | 약 −99.4% | [Raijin](https://raijin.gg/app/4704690/MECCHA_CHAMELEON) |
 | How to Fish(2026.8) | 협동 낚시 | 268,101–373,971(집계처별 상이) | 3,722(2026.11.27) | 약 −98.6% – −99.0% | [zero1.gg](https://zero1.gg/news/how-to-fish-268101-concurrent-players-steam), [ActivePlayer](https://activeplayer.io/how-to-fish/) |
-| Big Walk(2026.8) | 협동 걷기 | 46,409(출시일) | 1,491(스냅샷) | 약 −96.8% | [SteamRaw](https://steamraw.com/app/1478500/big-walk) |
+| Big Walk(2026.8) | 협동 걷기 | 46,224 | 1,491(스냅샷) | 약 −96.8% | [SteamRaw](https://steamraw.com/app/1478500/big-walk) |
 | BOMBANANA!(2026.9) | 협동 파티 | 22,936 | 약 1,972(스냅샷) | 약 −91.4% | [SteamPeaks](https://steampeaks.com/app/4656000/bombanana) |
 | Moon Sweepers(2026.10) | 16인 협동 청소 | 83,138 | 13,519(수주 뒤) | 약 −83.7% | [SteamDB](https://steamdb.info/app/5335510/charts/) |
 | Far Far West(2026.5) | 장르 미확인 | 월평균 약 1.7만(5월) | 월평균 약 3,200(6월) | 약 −81% | [Steambase](https://steambase.io/games/far-far-west/steam-charts) |
@@ -103,9 +103,7 @@ PC에서 확인된 유일한 강제 UI 기준은 Valve의 Steam Deck 규칙으�
 - 기본 해상도는 1280×800(권장) 또는 1280×720을 지원해야 한다.
 - 사용자가 글자 크기를, 가능하면 대비도 조절할 수 있어야 한다(권장).
 
-2026년 6월 29일 출시된 Steam Machine은 Deck보다 인증 제약이 적지만, 글자 크기 문제를 우려하는 목소리가 있다 [Wikipedia](https://en.wikipedia.org/wiki/Steam_Machine), [GamingOnLinux](https://gamingonlinux.com/2026/01/steam-machine-verification-will-have-fewer-constraints-than-steam-deck-but-text-sizing-worries-me). 2026년 11월 Steam 하드웨어 설문에서 Linux는 4.18%(2026년 최고), SteamOS는 0.91%였다(공식) [Valve 설문](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam).
-
-한 개발자 블로그는 Valve 하한보다 엄격한 12px를 실무 최소로 삼는다 [Blendo Games](https://blendogames.com/news/post/2026-02-19-steamdeckverification/). Deck은 작은 글자로 표시된 게임에서 돋보기 사용법을 안내한다 [Steam 커뮤니티](https://steamcommunity.com/discussions/forum/10/4551533524172175076/).
+2026년 6월 29일 출시된 Steam Machine은 Deck보다 인증 제약이 적지만, 글자 크기 문제를 우려하는 목소리가 있다 [Wikipedia](https://en.wikipedia.org/wiki/Steam_Machine), [GamingOnLinux](https://gamingonlinux.com/2026/01/steam-machine-verification-will-have-fewer-constraints-than-steam-deck-but-text-sizing-worries-me). 2026년 11월 Steam 하드웨어 설문에서 Linux는 4.18%로 2026년 최고였고(공식), SteamOS는 0.91%였다(추정) [Valve 설문](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam), [Hardware Busters](https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4/). 한 개발자 블로그는 Valve 하한보다 엄격한 12px를 실무 최소로 삼는다 [Blendo Games](https://blendogames.com/news/post/2026-02-19-steamdeckverification/).
 
 판단: PC 인디의 기준선은 1280×800에서 HUD·메뉴를 설계하고, 12px 이상 글자, 완전한 컨트롤러 내비게이션, 글자 크기 옵션을 갖추는 것이다. Steam Machine이 TV·패드 이용자를 넓히므로, 인증이 느슨해도 이 기준은 지키는 편이 안전하다.
 
@@ -300,8 +298,8 @@ Mega Crit도 생성형 AI 대신 사람이 만든 조잡한 플레이스홀더�
 - [Wikipedia: Steam Machine](https://en.wikipedia.org/wiki/Steam_Machine)
 - [GamingOnLinux: Steam Machine 인증](https://gamingonlinux.com/2026/01/steam-machine-verification-will-have-fewer-constraints-than-steam-deck-but-text-sizing-worries-me)
 - [Valve: Steam 하드웨어·소프트웨어 설문](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam)
+- [Hardware Busters: SteamOS 점유율](https://hwbusters.com/news/steam-hardware-survey-steamos-jumps-past-cachyos-as-linux-climbs-back-above-4/)
 - [Blendo Games: Steam Deck 인증](https://blendogames.com/news/post/2026-02-19-steamdeckverification/)
-- [Steam 커뮤니티: 돋보기 안내](https://steamcommunity.com/discussions/forum/10/4551533524172175076/)
 - [Vita Mahjong](https://vitamahjong.io/)
 - [네이트: 구글플레이 2026 수상작](https://m.news.nate.com/view/20261118n15558)
 - [AdMapix: Pixel Flow! 광고 전략](https://www.admapix.com/blog/ad-intelligence/pixel-flow-ad-strategy-2026)
